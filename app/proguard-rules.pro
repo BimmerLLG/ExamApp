@@ -1,0 +1,1 @@
+-keep class com.exam.app.data.db.entity.** { *; }
